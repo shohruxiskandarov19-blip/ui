@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <title>daisy ui</title>
+
+    <style>
+        .container {
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+    </style>
+
+</head>
+
+
+
+<body>
+    <header class="mt-6">
+        <div class="container mt-6">
+            <div class="navbar bg-base-100 shadow-sm container mx-auto px-4 mt-6">
+                <div class="navbar-start">
+                    <div class="dropdown">
+                        <div tabindex="0" role="button" class="btn btn-ghost btn-circle">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h16M4 18h7" />
+                            </svg>
+                        </div>
+                        <ul tabindex="-1"
+                            class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                            <li><a>Home</a></li>
+                            <li><a>Service</a></li>
+                            <li><a>Top cities</a></li>
+                            <li><a>Contract</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="navbar-center">
+                    <a class="btn btn-ghost text-xl text-color text-orange-500">EFOOD</a>
+                </div>
+                <div class="navbar-end">
+                    <div class="dropdown dropdown-end">
+                        <label tabindex="0" class="btn btn-ghost btn-circle">
+
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0
+7 7 0 0114 0z" />
+
+                            </svg>
+
+                        </label>
+
+                        <div tabindex="0" class="dropdown-content card card-compact w-64 p-2 shadow bg-white">
+
+                            <div class="card-body">
+
+                                <h2 class="font-bold text-lg">Foods Menu</h2>
+
+                                <ul class="menu">
+
+                                    <li><a>🍔 Burger</a></li>
+                                    <li><a>🍕 Pizza</a></li>
+                                    <li><a>🍟 Fries</a></li>
+                                    <li><a>🌭 Hot Dog</a></li>
+
+                                </ul>
+
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="dropdown dropdown-end">
+
+                        <label tabindex="0" class="btn btn-ghost btn-circle">
+
+                            <div class="indicator">
+
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032
+2.032 0 0118 14.158V11a6.002
+6.002 0 00-4-5.659V5a2 2 0
+10-4 0v.341C7.67 6.165 6
+8.388 6 11v3.159c0 .538-.214
+1.055-.595 1.436L4 17h5m6
+0v1a3 3 0 11-6 0v-1m6 0H9" />
+
+                                </svg>
+
+                                <span class="badge badge-xs badge-primary indicator-item"></span>
+
+                            </div>
+
+                        </label>
+
+                        <div tabindex="0" class="dropdown-content card card-compact w-64 p-2 shadow bg-white">
+
+                            <div class="card-body">
+
+                                <h2 class="font-bold text-lg">Zakazlar</h2>
+
+                                <ul class="menu">
+
+                                    <li><a>🍔 Burger zakaz qilindi</a></li>
+                                    <li><a>🍕 Pizza zakaz qilindi</a></li>
+
+                                </ul>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+    </header>
+
+    <main class="mt-6">
+        <section class="container mx-auto px-6 py-16">
+
+            <div class="flex flex-col lg:flex-row items-center justify-between">
+
+                <div class="max-w-xl">
+
+                    <h1 class="text-5xl font-bold text-gray-700 leading-tight">
+                        Super Fast
+                        <span class="text-orange-500">Food Delivery</span>
+                        Service
+                    </h1>
+
+                    <p class="text-gray-500 mt-6">
+                        We Provide Super Fast-Delivery Service. Let’s Use Our Services
+                        Right Now And Get Discounts Of Up To 50%
+                    </p>
+
+                    <div class="mt-8 flex items-center gap-6">
+
+                        <button class="bg-orange-500 text-white px-6 py-3 rounded-lg shadow hover:bg-orange-600">
+                            Explore Food
+                        </button>
+
+                        <label class="cursor-pointer flex items-center">
+
+
+                            <input type="checkbox" class="peer hidden">
+
+
+                            <span class="text-gray-600 underline peer-checked:hidden">
+                                Download App
+                            </span>
+
+
+
+                            <span class="loading loading-bars loading-xl  hidden peer-checked:inline-block ml-6"></span>
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <a href="#" class="hover-3d my-12 mx-2 cursor-pointer">
+
+                    <div
+                        class="card w-96  text-white bg-[radial-gradient(circle_at_bottom_left,#ffffff04_35%,transparent_36%),radial-gradient(circle_at_top_right,#ffffff04_35%,transparent_36%)] bg-size-[4.95em_4.95em]">
+                        <div class="mt-10 lg:mt-0">
+                            <img src="./zakaz.png" class="w-[500px]">
+                        </div>
+                    </div>
+
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </a>
+
+            </div>
+
+
+
+        </section>
+    </main>
+
+    <main class="container mt-6">
+        <section class="max-w-6xl mx-auto px-6 py-20 flex items-center justify-between">
+
+            <a href="#" class="hover-3d my-12 mx-2 cursor-pointer">
+
+                    <div
+                        class="card w-96  text-white bg-[radial-gradient(circle_at_bottom_left,#ffffff04_35%,transparent_36%),radial-gradient(circle_at_top_right,#ffffff04_35%,transparent_36%)] bg-size-[4.95em_4.95em]">
+                        <div class="mt-10 lg:mt-0">
+                            <img src="./food delivery 4.png" class="w-[500px]">
+                        </div>
+                    </div>
+
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </a>
+
+            </div>
+
+            <div class="w-1/2 pl-16">
+
+                <h1 class="text-4xl font-bold text-gray-700 leading-snug">
+                    <span class="text-orange-500">Stay</span> At Home, We Will
+                    <br>
+                    Provide <span class="text-orange-500">Good Food</span>
+                </h1>
+
+                <p class="text-gray-500 max-w-md mb-10">
+                    We provide tasty food and superfast delivery at your home.
+                    Let’s use our services right now and get discounts of up to 50%.
+                </p>
+
+                <button
+                    class="bg-orange-500 text-white px-8 py-3 rounded-full shadow-lg hover:bg-orange-600 transition">
+                    See more
+                </button>
+
+            </div>
+
+        </section>
+    </main>
+
+    <main>
+        <section>
+            <div class="max-w-6xl mx-auto px-4">
+
+                <h1 class="text-3xl font-bold text-center mb-12">
+                    <span class="text-gray-700">Top Food</span>
+                    <span class="text-orange-500"> Restaurant</span>
+                </h1>
+
+                <div class="grid md:grid-cols-3 gap-8">
+
+                    <div class="bg-gray-100 rounded-3xl overflow-hidden shadow-md">
+                        <img src="./pizza1.png" class="w-full h-56 object-cover">
+
+                        <div class="p-5">
+                            <h2 class="text-lg font-semibold text-gray-700 mb-3">Blaze Pizza</h2>
+
+                            <div class="flex items-center justify-between text-gray-500 text-sm">
+
+                                <div class="flex items-center gap-2">
+                                    <span>🕒</span>
+                                    <span>11.00 AM - 10.00 PM</span>
+                                </div>
+
+                                <button class="bg-orange-400 hover:bg-orange-500 text-white px-4 py-2 rounded-full">
+                                    →
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-100 rounded-3xl overflow-hidden shadow-md">
+                        <img src="./pizza2.png" class="w-full h-56 object-cover">
+
+                        <div class="p-5">
+                            <h2 class="text-lg font-semibold text-gray-700 mb-3">Pizza Ranch</h2>
+
+                            <div class="flex items-center justify-between text-gray-500 text-sm">
+
+                                <div class="flex items-center gap-2">
+                                    <span>🕒</span>
+                                    <span>09.00 AM - 10.00 PM</span>
+                                </div>
+
+                                <button class="bg-orange-400 hover:bg-orange-500 text-white px-4 py-2 rounded-full">
+                                    →
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-100 rounded-3xl overflow-hidden shadow-md">
+                        <img src="./pizza3.png" class="w-full h-56 object-cover">
+
+                        <div class="p-5">
+                            <h2 class="text-lg font-semibold text-gray-700 mb-3">Dion’s Pizza Hut</h2>
+
+                            <div class="flex items-center justify-between text-gray-500 text-sm">
+
+                                <div class="flex items-center gap-2">
+                                    <span>🕒</span>
+                                    <span>10.00 AM - 12.00 PM</span>
+                                </div>
+
+                                <button class="bg-orange-400 hover:bg-orange-500 text-white px-4 py-2 rounded-full">
+                                    →
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <main>
+        <section class="mt-10">
+            <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-10">
+
+                <div class="max-w-lg">
+
+                    <h2 class="text-4xl font-bold text-gray-700 mb-6">
+                        Download Our <span class="text-orange-500">Mobile App</span>
+                    </h2>
+
+                    <p class="text-gray-500 mb-8 leading-relaxed">
+                        It's all at your fingertips -- the restaurants you love. Find the right
+                        food to suit your mood, and make the first bite last. Go ahead,
+                        download app and get 50% discount
+                    </p>
+
+                    <div class="flex gap-4">
+                        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                            class="h-12">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                            class="h-12">
+                    </div>
+
+                </div>
+
+
+                <div class="relative flex items-center justify-center">
+
+                    <a href="#" class="hover-3d my-12 mx-2 cursor-pointer">
+
+                    <div
+                        class="card w-96  text-white bg-[radial-gradient(circle_at_bottom_left,#ffffff04_35%,transparent_36%),radial-gradient(circle_at_top_right,#ffffff04_35%,transparent_36%)] bg-size-[4.95em_4.95em]">
+                        <div class="mt-10 lg:mt-0">
+                            <img src="./brs.png" class="w-[500px]">
+                        </div>
+                    </div>
+
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </a>
+
+            </div>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <main>
+        <section class="w-full flex justify-center mt-10">
+            <div
+                class="max-w-5xl w-full bg-gradient-to-r from-orange-400 to-orange-500 rounded-3xl py-16 px-10 text-center shadow-lg justify-content:center">
+
+                <h2 class="text-3xl md:text-4xl font-semibold text-white mb-10">
+                    Subscribe to get the Latest Offer
+                </h2>
+
+                <div class="bg-white rounded-full flex items-center p-2 max-w-2xl mx-auto shadow-md">
+
+                    <input type="email" placeholder="Enter your email addres"
+                        class="flex-1 px-6 py-3 outline-none rounded-full text-gray-600" />
+
+                    <button 
+                        class="bg-orange-500 hover:bg-orange-600 text-white px-8 py-3 rounded-full font-medium transition">
+                        Subscribe
+                    </button>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer sm:footer-horizontal bg-neutral text-neutral-content p-10 mt-10">
+  <nav>
+    <h6 class="footer-title">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Company</h6>
+    <a class="link link-hover">About us</a>
+    <a class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Legal</h6>
+    <a class="link link-hover">Terms of use</a>
+    <a class="link link-hover">Privacy policy</a>
+    <a class="link link-hover">Cookie policy</a>
+  </nav>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</body>
+
+</html>
